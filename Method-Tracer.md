@@ -29,3 +29,11 @@ Both methods have the following arguments for fine tuning the trace:
 | firstRender | bool? | null | when available, usually if the tracer is called by OnAfterRender methods |
 | options | WvTraceMethodOptions | new() | setting up the limits, exceeding which will be presented by the service as a limit exceeded |
 | methodName | string | automatic | Automatically initialized by [CallerMemberName] atttribute. Override only if you need to. |
+
+The options ```WvTraceMethodOptions``` model has the following properties:
+| argument | type | default | description |
+| --- | --- | --- | --- |
+| DurationLimitMS | long | 1000 | How many milliseconds is an OK for executing this method. |
+| CallLimit | long | 10 | How many calls is OK for this method. |
+| MemoryLimitTotalBytes | long | 2048 | What is the total maximum memory limit. |
+| MemoryLimitDeltaBytes | long | 2048 | What is the maximum memory delta limit between enter and exit. |
