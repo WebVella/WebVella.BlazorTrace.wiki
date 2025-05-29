@@ -37,18 +37,18 @@ builder.Services.AddBlazorTrace();
 ```
 6. Thats it. You can start reviewing the data by pressing the **F1** key or click on the red button on the top right corner of your screen.
 
-### Method OnEnter/OnExit call information
+Method OnEnter/OnExit call information
 
 ![BlazorTrace modal](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/trace-modal-methods.png)
 
-### Log signals information
+Log signals information
 
 ![BlazorTrace modal](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/trace-modal-signals.png)
 
-### Trace calls detail information
+Trace calls detail information
 
 ![BlazorTrace modal](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/trace-list-modal.png)
 
-### Memory detail information
+Memory detail information
 
 ![BlazorTrace modal](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/memory-modal.png)
