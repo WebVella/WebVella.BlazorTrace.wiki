@@ -21,3 +21,8 @@ The method has the following arguments for fine tuning the trace:
 | customData | string? | null | custom string or JSON that you need stored with each call for more advanced tracing |
 | options | WvTraceSignalOptions | new() | setting up the limits, exceeding which will be presented by the service as a problem |
 | methodName | string | automatic | Automatically initialized by [CallerMemberName] atttribute. Override only if you need to. |
+
+The options ```WvTraceSignalOptions``` model has the following properties:
+| argument | type | default | description |
+| --- | --- | --- | --- |
+| CallLimit | long | 10 | How many calls is OK for this method. |
