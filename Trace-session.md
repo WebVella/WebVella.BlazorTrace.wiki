@@ -1,0 +1,2 @@
+If not a saved snapshot, the trace information is always for the current reload of the page. If the page is reloaded, the previous not saved session will be lost and initialized again.
+This also means that in different browser tabs you will get different trace session data.
