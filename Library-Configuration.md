@@ -19,3 +19,5 @@ These options are as follow:
 | MemoryTraceIncludeFieldNameContainsFromList | List<string> | new() | Field Names that are containing one of the strings in this list will be always included in the trace |
 | MemoryTraceExcludeFieldNameContainsFromList | List<string> | new(){"k__BackingField"} | Field Names that are containing one of the strings in this list will be excluded from the trace. Some field names are excluded by default. Set the <ExcludeDefaultFieldNames> to false if you need them |
 | ExcludeDefaultFieldNames | bool | true | By default some field names that are excluded for convenience. |
+| DefaultTraceMethodOptions | WvTraceMethodOptions? | null | Override the default Trace method options |
+| DefaultTraceSignalOptions | WvTraceSignalOptions? | null | Override the default Trace signal options |
