@@ -14,6 +14,6 @@ It accepts the following parameters:
 
 | parameter | type | default | description |
 | --- | --- | --- | --- |
-| Position | WvButtonPosition (enum) | WvButtonPosition.RightTop | the 'heart button' position on the screen |
+| Position | WvButtonPosition (enum) | WvButtonPosition.RightTop | the 'heart button' position on the screen. Hidden is also an option |
 | ButtonColor | string (css color) | "#be123c" | the background color of the 'heart button' |
 
