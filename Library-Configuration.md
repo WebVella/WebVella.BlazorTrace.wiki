@@ -11,7 +11,7 @@ builder.Services.AddBlazorTrace(new WvBlazorTraceConfiguration()
 These options are as follow:
 | property | type | default | description |
 |---|---|---|---|
-| EnableTracing  | bool | true | By default the tracing is enabled in DEBUG, but from this property you can stop the tracing globally |
+| EnableTracing  | bool | true | By default the tracing is enabled, but from this property you can stop the tracing globally |
 | EnableF1Shortcut | bool | true | By default F1 will open the trace modal |
 | MemoryIncludeAssemblyList| List<string> | new() | Assemblies name start strings that you want to always include in memory trace. |
 | MemoryExcludeAssemblyList| List<string> | new(){"Microsoft.AspNetCore"} | Assemblies name start strings that you want to exclude from memory trace. Some framework assemblies are excluded by default. Set the <ExcludeDefaultFrameworkAssemblies> to false if you need them |
