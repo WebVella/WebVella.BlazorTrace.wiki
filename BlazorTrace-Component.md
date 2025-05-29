@@ -1,5 +1,6 @@
 The <BlazorTrace/> component is presenting the trace information for you, when you press the F1 button (by default) or click on the "heart" button on the top right corner of your screen (by default). 
-In order it to work, you will need to include it in your ```App.razor``` file in the following way:
+
+In order it to work, you will need to include it in your ```App.razor``` or ```Routes.razor``` file in the following way:
 
 ``` razor
 <Router AppAssembly="@typeof(App).Assembly">
