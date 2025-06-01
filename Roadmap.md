@@ -1,0 +1,5 @@
+- Create Help pages for each screen with tips.
+- Create "Clear Current" session functionality to quickly flush all the current tracers.
+- Virtualize the result rows for scalable interface
+- Create "Mute" trace functionality to mute tracers based on module, component, component instance, method or custom data
+- Add configuration options to set limits based on memory variable field names
