@@ -1,4 +1,4 @@
-By signals you can trace an event happening within your components, that can be tracked by its name or custom data. All calls are processed in a different thread and are not influencing your method execution time.
+By signals you can trace an event happening within your components in detail, that can be tracked by its name or custom data. All calls are processed in a different thread and are not influencing your method execution time.
 Signals can be called not only from Blazor components but also from other service methods.
 
 Here is an example:
