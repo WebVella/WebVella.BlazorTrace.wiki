@@ -65,7 +65,7 @@ if there are many returns in the method you can also do it with try/finally bloc
 		WvBlazorTraceService.OnSignal(caller: this, signalName: "counter");
 	}
 ```
-7. Thats it. You can start reviewing the data by pressing the **F1** key or click on the red button on the top right corner of your screen.
+7. Thats it. You can start reviewing the data. PRO TIP: Use the F1 (show) and Esc (hide) to save time.
 
 Method OnEnter/OnExit call information
 
