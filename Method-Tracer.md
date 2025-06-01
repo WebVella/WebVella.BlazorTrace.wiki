@@ -4,7 +4,14 @@ The method tracers are dependent on two method calls:
 - at the start of the traced method: WvBlazorTraceService.OnEnter
 - at the end of the traced method: WvBlazorTraceService.OnExit
 
-This ensures that we get a complete picture of the method execution at runtime. Here is an example:
+This ensures that we get a complete picture of the method execution at runtime. The best way is to first start with all your LifeCycle methods:
+- OnInitialized,OnInitializedAsync
+- OnAfterRender, OnAfterRenderAsync
+- OnParametersSet, OnParametersSetAsync
+- ShouldRender
+- Dispose, DisposeAsync (if you have it)
+
+Here is an example:
 
 ``` csharp
 protected override void OnInitialized()
