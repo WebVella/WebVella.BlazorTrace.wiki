@@ -15,6 +15,23 @@ protected override void OnInitialized()
 	WvBlazorTraceService.OnExit(component: this);
 }
 ```
+if there are many returns in the method you can also do it with try/finally block
+
+``` csharp
+	protected override void OnInitialized()
+	{
+		try
+		{
+			WvBlazorTraceService.OnEnter(component: this);
+			base.OnInitialized();
+			//Do something
+		}
+		finally
+		{
+			WvBlazorTraceService.OnExit(component: this);
+		}
+	}
+```
 
 IMPORTANT: method duration and memory delta are evaluated only OnExit.
 
