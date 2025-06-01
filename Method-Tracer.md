@@ -1,4 +1,4 @@
-The method tracers are feeding runtime information to the library. All calls are processed in a different thread and are not influencing your method execution time.
+The method tracers are feeding runtime information to the library. All calls are processed in a different thread and are not influencing your method execution time. They reveal the broader picture or where to look into details for issues. 
 
 The method tracers are dependent on two method calls:
 - at the start of the traced method: WvBlazorTraceService.OnEnter
