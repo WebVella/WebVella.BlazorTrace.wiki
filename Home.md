@@ -108,11 +108,11 @@ There are several arguments that you can call them with, but here is an example 
 
 8. Thats it. You can start reviewing the data. PRO TIP: Use the F1 (show) and Esc (hide) to save time.
 
-### Method OnEnter/OnExit call information
+Method OnEnter/OnExit call information
 
 ![BlazorTrace modal](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/trace-modal-methods.png)
 
-### Log signals information
+Log signals information
 
 ![BlazorTrace modal](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/trace-modal-signals.png)
 
@@ -120,18 +120,18 @@ There are several arguments that you can call them with, but here is an example 
 
 ![BlazorTrace modal](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/trace-list-modal.png)
 
-### Memory detail information
+Memory detail information
 
 ![BlazorTrace modal](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/memory-modal.png)
 
-### Limit hits
+Limit hits
 
 ![BlazorTrace modal](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/limits-modal.png)
 
-### Snapshots
+Snapshots
 
 ![BlazorTrace modal](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/trace-modal-snapshots.png)
 
-### Muted traces
+Muted traces
 
 ![BlazorTrace modal](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/trace-modal-muted.png)
