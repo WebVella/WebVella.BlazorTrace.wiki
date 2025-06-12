@@ -13,6 +13,10 @@ These options are as follow:
 |---|---|---|---|
 | EnableTracing  | bool | true | By default the tracing is enabled, but from this property you can stop the tracing globally |
 | EnableF1Shortcut | bool | true | By default F1 will open the trace modal |
+| TraceIncludeMethodList| List<string> | new() | Method name start strings that you want to always include in memory trace.  |
+| TraceExcludeMethodList| List<string> | new(){"<>","get_","set_"} | Method name start strings that you want to exclude from memory trace. 
+	/// Some framework method are excluded by default. Set the <ExcludeDefaultMethods> to false if you need them |
+| ExcludeDefaultMethods| bool | true | By default some framework methods are excluded for convenience. |
 | MemoryIncludeAssemblyList| List<string> | new() | Assemblies name start strings that you want to always include in memory trace. |
 | MemoryExcludeAssemblyList| List<string> | new(){"Microsoft.AspNetCore"} | Assemblies name start strings that you want to exclude from memory trace. Some framework assemblies are excluded by default. Set the <ExcludeDefaultFrameworkAssemblies> to false if you need them |
 | ExcludeDefaultAssemblies| bool | true | By default some framework assemblies are excluded for convenience. |
