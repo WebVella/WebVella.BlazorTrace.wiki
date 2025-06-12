@@ -1,3 +1,4 @@
+## Overview
 The method tracers are feeding runtime information to the library. All calls are processed in a different thread and are not influencing your method execution time. They reveal the broader picture or where to look into details for issues. 
 
 The method tracers are dependent on two method calls:
@@ -11,6 +12,34 @@ This ensures that we get a complete picture of the method execution at runtime. 
 - ShouldRender
 - Dispose, DisposeAsync (if you have it)
 
+## Decorate the component class or methods with the [WvBlazorTrace] attribute
+
+``` csharp
+// if razor component without code behind
+@attribute [WvBlazorTrace]
+```
+
+``` csharp
+// if razor.cs code behind you can decorate the entire class
+[WvBlazorTrace]
+public partial class Test1 : ComponentBase
+{
+	//code...
+}
+```
+
+``` csharp
+// if razor.cs code behind you can decorate only several methods you need traced
+public partial class Test1 : ComponentBase
+{
+
+	[WvBlazorTrace]
+	private void _countTest1(){}
+
+}
+```
+
+## Calling manually the trace methods, but having more options
 Here is an example:
 
 ``` csharp
