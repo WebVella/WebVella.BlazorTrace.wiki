@@ -1,3 +1,7 @@
+## Overview
+BlazorTrace is a tool for tracing most common problems when developing a Blazor application like unnecessary renders, memory leaks, slow components. It works as a singleton service, which means that the data from all tabs will be stored in one place.
+For convenience use the shortcuts of "F1" to show the tool and "Escape" to hide the tool.
+
 ## Snapshot Management
 ![snapshots](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/main-snapshots.png)
 
@@ -27,3 +31,15 @@ On the right side you can review or manage some of the additional elements of th
 - Help - link to this wiki
 
 ## Filters
+![navigation](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/main-filters.png)
+
+You can filter the presented data based on your specific needs. These filters will be stored locally in the browser and automatically reloaded on refresh or application startup.
+
+## Actions
+![navigation](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/main-row-actions.png)
+![navigation](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/main-row-actions-2.png)
+Each row from the presented data can be interacted with in the following ways:
+- pin / unpin - by clicking on the pin icon button, you can make a row appear always on top of the list
+- mute - by clicking on the slashed bell icon button, you can select to apply various mute filters, derived from the context of the row, which will hide information based on the assembly of the row, or its component name, method and other. To remove a mute filter, use the "Muted" menu item from the right side navigation.
+- calls details - by clicking on the calls info cell of the row (there is a popup icon in front of it), you can review more details about the calls.
+- memory details - by clicking on the memory info cell of the row (there is a popup icon in front of it), you can review more details about the memory.
