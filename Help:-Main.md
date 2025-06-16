@@ -37,7 +37,8 @@ You can filter the presented data based on your specific needs. These filters wi
 
 ## Actions
 ![navigation](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/main-row-actions.png)
-![navigation](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/main-row-actions-2.png)
+![navigation 2](https://github.com/WebVella/WebVella.BlazorTrace/blob/main/images/main-row-actions-2.png)
+
 Each row from the presented data can be interacted with in the following ways:
 - pin / unpin - by clicking on the pin icon button, you can make a row appear always on top of the list
 - mute - by clicking on the slashed bell icon button, you can select to apply various mute filters, derived from the context of the row, which will hide information based on the assembly of the row, or its component name, method and other. To remove a mute filter, use the "Muted" menu item from the right side navigation.
