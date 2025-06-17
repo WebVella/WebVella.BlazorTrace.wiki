@@ -44,3 +44,12 @@ Each row from the presented data can be interacted with in the following ways:
 - mute - by clicking on the slashed bell icon button, you can select to apply various mute filters, derived from the context of the row, which will hide information based on the assembly of the row, or its component name, method and other. To remove a mute filter, use the "Muted" menu item from the right side navigation.
 - calls details - by clicking on the calls info cell of the row (there is a popup icon in front of it), you can review more details about the calls.
 - memory details - by clicking on the memory info cell of the row (there is a popup icon in front of it), you can review more details about the memory.
+
+## Data columns 
+- module - the assembly name of the class / component
+- component - the class/component of the trace caller
+- method - the method that is traced
+- calls - how many trace calls are registered. The tool tries to pair onEnter and onExit calls by processing them in queue and looking for the first unExited call. 
+- memory - an estimate of the component/class memory at the time of the most recent trace call, by cycling through the component class properties 5 levels deep
+- duration - the timespan between of the onEnter and onExit of the most recent trace
+- limits - how many times various limits were hit. Listed in the following order by type: method calls, memory total, memory delta, duration
